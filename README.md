@@ -11,7 +11,7 @@ default** — anything that changes a resource requires an explicit `--apply` fl
 
 | Tool | Area | What it does | Read-only |
 |------|------|--------------|-----------|
-| [aws/cost-audit/](aws/cost-audit/) | AWS | Audits an account for avoidable spend (idle resources, unattached volumes, old snapshots) | ✅ |
+| [aws/cost-audit/](aws/cost-audit/) | AWS | Multi-region inventory of cost-bearing resources; flags customer-managed KMS keys and prints (never runs) cleanup commands | ✅ |
 
 _Add a row here whenever a new tool lands._
 
